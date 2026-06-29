@@ -1,16 +1,21 @@
-# accounting_app
+# 理財大富翁 (Accounting App)
 
-A new Flutter project.
+## 專案介紹
+本專題使用 Flutter 開發，結合理財記帳與大富翁遊戲化機制，
+讓使用者能透過每日記帳累積骰子，完成遊戲挑戰並獲得獎勵，
+提升理財習慣與記帳意願。
 
-## Getting Started
+## 功能
+- 收入 / 支出管理
+- 月預算設定
+- 支出統計分析
+- SQLite 本地資料庫
+- 理財大富翁遊戲
+- 獎勵系統
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 使用技術
+- Flutter
+- Dart
+- SQLite (sqflite)
+- fl_chart
+資訊工程系 專題作品
